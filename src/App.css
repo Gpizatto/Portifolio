@@ -1,0 +1,121 @@
+/* Container principal */
+#root {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* Remove scroll lateral no mobile */
+body {
+  overflow-x: hidden;
+}
+
+/* Logo */
+
+.logo {
+  height: 5em;
+  padding: 1rem;
+  transition: filter 300ms;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 1.5em #646cffaa);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 1.5em #61dafbaa);
+}
+
+/* animação logo */
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* animação apenas desktop */
+
+@media (min-width: 768px) {
+  .logo {
+    height: 6em;
+    padding: 1.5em;
+  }
+}
+
+/* GRID DOS CARDS */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* card individual */
+
+.card {
+  padding: 20px;
+  border-radius: 12px;
+  background: #1e1e1e;
+  text-align: left;
+  word-wrap: break-word;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* efeito hover */
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* texto auxiliar */
+
+.read-the-docs {
+  color: #888;
+}
+
+/* ajustes para tablet */
+
+@media (max-width: 768px) {
+
+  #root {
+    padding: 14px;
+  }
+
+  .cards {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+
+}
+
+/* ajustes para celular */
+
+@media (max-width: 640px) {
+
+  #root {
+    padding: 12px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .card {
+    padding: 16px;
+  }
+
+  .logo {
+    height: 3.5em;
+    padding: 0.5em;
+  }
+
+}
